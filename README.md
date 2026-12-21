@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @tarekalaruri
-- 👀 Building Stuut, Previously founded @fairmarkit, active angel investor AxionRay, Sanas.ai, Rundoo, SwagUp, MelodyArc, Corgea, Clubfeast, RendaloMaq, Tank Payments, Enigma, Relevize, Smalls, Zelta, HyperDx, Tollbit, Dashlar, Atopile, Retell AI
-- 🌱 I’m currently learning ML, NLP, Transformers and anything tech related to tangible business outcomes
+- 👀 Building Stuut, Previously founded @fairmarkit
 - 💞️ Learning
 - 📫 tarek@stuut.co or tarekalaruri@Gmail.com
-- ⚡ Fun fact: Skipped a few grades
