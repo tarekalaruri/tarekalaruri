@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @tarekalaruri
 - 👀 Building Stuut, Previously founded @fairmarkit
 - 💞️ Learning
-- 📫 tarek@stuut.co or tarekalaruri@Gmail.com
+- 📫 tarek@stuut.co or tarekalaruri@gmail.com
